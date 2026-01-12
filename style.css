@@ -10,6 +10,10 @@ html,body{
     height: 100%;
     width:100%;
 }
+html {
+  scroll-behavior: smooth;
+}
+
 
 #nav {
     height: 120px;
@@ -105,3 +109,4 @@ font-size: 20px;
     width: 40%;
     
 }
+
